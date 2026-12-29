@@ -1,1 +1,408 @@
-<h1>Mahmoud Awad El Shahat</h1>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمود عوض الشحات · مطوّر واجهات أمامية ومصمم جرافيك</title>
+<meta name="description" content="محمود عوض الشحات، مطوّر واجهات أمامية ومصمم جرافيك من العاشر من رمضان، مصر. مواقع ثنائية اللغة، هويات بصرية، دعم فني وإعداد شبكات.">
+<meta name="author" content="Mahmoud Awad El Shahat">
+<meta name="theme-color" content="#14120e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="محمود عوض الشحات · Front-End Developer & Graphic Designer">
+<meta property="og:description" content="مواقع ثنائية اللغة، هويات بصرية، دعم فني وإعداد شبكات. متاح للعمل الحر والعمل عن بُعد.">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314120e'/%3E%3Ctext x='32' y='43' font-family='Arial,Helvetica,sans-serif' font-size='26' font-weight='bold' fill='%23fbf8f2' text-anchor='middle'%3EMA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14120e; --ink-2:#3b352c; --muted:#726a5c;
+  --paper:#fbf8f2; --card:#ffffff; --line:#e8e1d3;
+  --accent:#0f7b62; --accent-ink:#0b5b48;
+  --radius:18px; --wrap:1080px;
+  --shadow:0 1px 2px rgba(20,18,14,.04), 0 12px 32px -18px rgba(20,18,14,.28);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:20px}
+.skip{position:absolute;inset-inline-start:-9999px}
+.skip:focus{inset-inline-start:16px;top:12px;z-index:100;background:#fff;padding:8px 14px;border-radius:8px;border:1px solid var(--line)}
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(251,248,242,.82);backdrop-filter:saturate(180%) blur(12px);border-block-end:1px solid transparent;transition:border-color .2s,background .2s}
+.site-header.scrolled{border-block-end-color:var(--line);background:rgba(251,248,242,.96)}
+.header-inner{display:flex;align-items:center;gap:14px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;flex:none}
+.brand-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--ink);color:#fff;font-size:13px;font-weight:800;letter-spacing:.5px}
+.brand-name{font-size:15px}
+.nav{flex:1;display:none;justify-content:flex-end;gap:22px;font-size:15px;font-weight:600}
+.nav a{text-decoration:none;color:var(--ink-2);padding-block:6px;border-block-end:2px solid transparent}
+.nav a:hover{color:var(--accent-ink);border-block-end-color:var(--accent)}
+.lang-btn{margin-inline-start:auto;font:inherit;font-size:14px;font-weight:700;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 15px;cursor:pointer;transition:border-color .2s,color .2s}
+.lang-btn:hover{border-color:var(--ink)}
+@media(min-width:760px){.nav{display:flex}.lang-btn{margin-inline-start:18px}}
+/* hero */
+.hero{position:relative;overflow:hidden;padding-block:60px 52px}
+.hero::before{content:"";position:absolute;inset-inline-end:-140px;top:-180px;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(15,123,98,.16),rgba(15,123,98,0) 70%);pointer-events:none}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--accent-ink);background:rgba(15,123,98,.08);border:1px solid rgba(15,123,98,.18);padding:5px 13px;border-radius:999px;margin:0 0 18px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(15,123,98,.14);flex:none}
+h1{font-size:clamp(34px,8.4vw,58px);line-height:1.16;margin:0 0 10px;font-weight:800;letter-spacing:-.5px}
+[lang="ar"] h1{letter-spacing:0}
+.role{font-size:clamp(16px,3.6vw,21px);font-weight:600;color:var(--ink-2);margin:0 0 16px}
+.lede{font-size:17px;color:var(--muted);max-width:58ch;margin:0 0 26px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;transition:transform .15s ease,background .2s,border-color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--ink);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:#000}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink)}
+.btn-wa{background:var(--accent);color:#fff}
+.btn-wa:hover{background:var(--accent-ink)}
+/* sections */
+.section{padding-block:52px}
+.section-title{font-size:clamp(24px,4.8vw,32px);margin:0 0 8px;font-weight:800;line-height:1.3}
+.section-sub{color:var(--muted);margin:0 0 28px;max-width:62ch;font-size:16px}
+/* about */
+.about-grid{display:grid;gap:26px}
+@media(min-width:860px){.about-grid{grid-template-columns:1.4fr .85fr;gap:48px;align-items:start}}
+.about-text p{margin:0 0 14px;color:var(--ink-2)}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:18px 0 0}
+.chips li{font-size:13px;font-weight:600;color:var(--ink-2);background:#fff;border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+.facts{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow)}
+.facts dl{margin:0;display:grid;gap:14px}
+.facts dt{font-size:12px;letter-spacing:.6px;color:var(--muted);font-weight:700}
+[lang="ar"] .facts dt{letter-spacing:0}
+.facts dd{margin:2px 0 0;font-weight:600;font-size:15px}
+/* work */
+.work-grid{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:700px){.work-grid{grid-template-columns:repeat(2,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 1px 2px rgba(20,18,14,.05),0 22px 44px -22px rgba(20,18,14,.35)}
+.card-media{aspect-ratio:16/10;background:#f0ece3;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover}
+.card-body{padding:18px 20px 20px}
+.card-kicker{font-size:12px;font-weight:700;color:var(--accent-ink);margin:0 0 6px}
+.card h3{margin:0 0 8px;font-size:19px;font-weight:800;line-height:1.4}
+.card-desc{margin:0;color:var(--muted);font-size:15px}
+.card-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-block-start:14px;font-size:14px;font-weight:700}
+.card-links a{color:var(--accent-ink);text-decoration:none;border-block-end:1px solid rgba(15,123,98,.35)}
+.card-links a:hover{border-block-end-color:var(--accent-ink)}
+/* services */
+.services{display:grid;gap:16px}
+@media(min-width:700px){.services{grid-template-columns:repeat(2,1fr)}}
+.service{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.service h3{margin:14px 0 6px;font-size:17px;font-weight:800}
+.service p{margin:0;color:var(--muted);font-size:15px}
+.icon{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(15,123,98,.1);color:var(--accent-ink);flex:none}
+.icon svg{width:20px;height:20px}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:20px;border-inline-start:2px solid var(--line);padding-inline-start:20px}
+.timeline li{position:relative}
+.timeline li::before{content:"";position:absolute;inset-inline-start:-27px;top:10px;width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--paper)}
+.tl-role{font-weight:800;margin:0;font-size:16px}
+.tl-meta{font-size:14px;color:var(--muted);margin:2px 0 4px}
+.tl-desc{margin:0;font-size:15px;color:var(--ink-2)}
+/* contact */
+.contact{background:var(--ink);color:#f6f2ea;margin-block-start:20px}
+.contact .wrap{padding-block:56px}
+.contact h2{font-size:clamp(26px,5.2vw,36px);margin:0 0 10px;font-weight:800;line-height:1.3}
+.contact p{color:#c9c2b4;max-width:54ch;margin:0 0 24px}
+.contact-grid{display:grid;gap:12px}
+@media(min-width:640px){.contact-grid{grid-template-columns:repeat(2,1fr)}}
+.contact-link{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);text-decoration:none;transition:background .2s,border-color .2s}
+.contact-link:hover{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.22)}
+.contact-link strong{display:block;font-size:15px}
+.contact-link span{font-size:13px;color:#b9b2a4;word-break:break-word}
+.contact-link .icon{background:rgba(255,255,255,.1);color:#f6f2ea}
+.footer{border-block-start:1px solid rgba(255,255,255,.12);margin-block-start:38px;padding-block-start:20px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:13px;color:#9c958a}
+/* reveal */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.btn:hover,.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">تخطَّ إلى الأعمال</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">MA</span>
+      <span class="brand-name" data-ar="محمود عوض" data-en="Mahmoud Awad">محمود عوض</span>
+    </a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#about" data-ar="عني" data-en="About">عني</a>
+      <a href="#work" data-ar="أعمالي" data-en="Work">أعمالي</a>
+      <a href="#services" data-ar="خدماتي" data-en="Services">خدماتي</a>
+      <a href="#experience" data-ar="الخبرة" data-en="Experience">الخبرة</a>
+      <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+    </nav>
+    <button class="lang-btn" id="langBtn" type="button" aria-label="Switch to English">EN</button>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow"><span class="dot"></span><span data-ar="متاح للعمل الحر والعمل عن بُعد" data-en="Available for freelance and remote work">متاح للعمل الحر والعمل عن بُعد</span></p>
+      <h1 data-ar="محمود عوض الشحات" data-en="Mahmoud Awad El Shahat">محمود عوض الشحات</h1>
+      <p class="role" data-ar="مطوّر واجهات أمامية · مصمم جرافيك · دعم فني وشبكات" data-en="Front-End Developer · Graphic Designer · IT Support &amp; Networking">مطوّر واجهات أمامية · مصمم جرافيك · دعم فني وشبكات</p>
+      <p class="lede" data-ar="أبني صفحات ويب سريعة وثنائية اللغة، وأصمّم هويات بصرية كاملة، ومعايا خلفية عملية في الدعم الفني وإعداد الشبكات. خريج نظم معلومات 2024، من العاشر من رمضان، مصر." data-en="I build fast bilingual websites, design complete brand identities, and bring hands-on IT support and networking experience. Information Systems graduate (2024), based in 10th of Ramadan City, Egypt.">أبني صفحات ويب سريعة وثنائية اللغة، وأصمّم هويات بصرية كاملة، ومعايا خلفية عملية في الدعم الفني وإعداد الشبكات. خريج نظم معلومات 2024، من العاشر من رمضان، مصر.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#work" data-ar="شوف أعمالي" data-en="See my work">شوف أعمالي</a>
+        <a class="btn btn-wa" href="https://wa.me/201022399868" target="_blank" rel="noopener" data-ar="كلّمني على واتساب" data-en="Message me on WhatsApp">كلّمني على واتساب</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap reveal">
+      <h2 class="section-title" data-ar="عنّي" data-en="About">عنّي</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p data-ar="بشتغل على واجهة الويب: HTML وCSS وJavaScript، بصفحات متجاوبة وسريعة ودعم كامل للعربية (RTL). آخر شغل ليّا موقع أكاديمي ثنائي اللغة لعميل حقيقي، شغّال على harbyezz.com وكوده على GitHub." data-en="I work on the front end: HTML, CSS and JavaScript, with responsive, fast pages and full Arabic (RTL) support. My latest work is a bilingual academic site for a real client, live at harbyezz.com with its source on GitHub.">بشتغل على واجهة الويب: HTML وCSS وJavaScript، بصفحات متجاوبة وسريعة ودعم كامل للعربية (RTL). آخر شغل ليّا موقع أكاديمي ثنائي اللغة لعميل حقيقي، شغّال على harbyezz.com وكوده على GitHub.</p>
+          <p data-ar="وفي التصميم، بعمل هويات بصرية من الأول للآخر: الشعار، نظام الألوان، التطبيقات (كروت، تغليف، سوشيال ميديا)، وقوائم الأسعار والكتالوجات." data-en="On the design side I build identities end to end: the mark, the colour system, the applications (cards, packaging, social), and price lists or catalogues.">وفي التصميم، بعمل هويات بصرية من الأول للآخر: الشعار، نظام الألوان، التطبيقات (كروت، تغليف، سوشيال ميديا)، وقوائم الأسعار والكتالوجات.</p>
+          <p data-ar="خلفيتي في تكنولوجيا المعلومات بتخلّيني مرتاح مع السيرفرات والنشر وقراءة اللوجات وحل المشاكل في بيئة حقيقية، مش بس في الكود. متخرج من معهد الحاسبات ونظم المعلومات (HICMIS) سنة 2024، ومشروع التخرج كان منصة ويب لخدمات الصحة النفسية." data-en="My IT background keeps me comfortable with servers, deployment, reading logs and fixing real-environment problems, not just code. I graduated from HICMIS in 2024, and my graduation project was a web platform for mental health services.">خلفيتي في تكنولوجيا المعلومات بتخلّيني مرتاح مع السيرفرات والنشر وقراءة اللوجات وحل المشاكل في بيئة حقيقية، مش بس في الكود. متخرج من معهد الحاسبات والنظم (HICMIS) سنة 2024، ومشروع التخرج كان منصة ويب لخدمات الصحة النفسية.</p>
+          <ul class="chips" aria-label="المهارات">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git &amp; GitHub</li><li>RTL / Arabic web</li><li>Linux (RHEL)</li><li>Windows Server</li><li>FortiGate</li><li>Python basics</li><li>Node.js (learning)</li><li>PostgreSQL (learning)</li><li>Docker (learning)</li>
+          </ul>
+        </div>
+        <aside class="facts">
+          <dl>
+            <div><dt data-ar="الموقع" data-en="Location">الموقع</dt><dd data-ar="العاشر من رمضان، الشرقية، مصر" data-en="10th of Ramadan City, Egypt">العاشر من رمضان، الشرقية، مصر</dd></div>
+            <div><dt data-ar="التعليم" data-en="Education">التعليم</dt><dd data-ar="بكالوريوس نظم معلومات، 2024" data-en="BSc Information Systems, 2024">بكالوريوس نظم معلومات، 2024</dd></div>
+            <div><dt data-ar="اللغات" data-en="Languages">اللغات</dt><dd data-ar="عربي (اللغة الأم) · إنجليزي (B1)" data-en="Arabic (native) · English (B1)">عربي (اللغة الأم) · إنجليزي (B1)</dd></div>
+            <div><dt data-ar="التفرغ" data-en="Availability">التفرغ</dt><dd data-ar="عمل حر · عمل عن بُعد" data-en="Freelance · remote work">عمل حر · عمل عن بُعد</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <h2 class="section-title reveal" data-ar="أعمالي" data-en="Work">أعمالي</h2>
+      <p class="section-sub reveal" data-ar="مشاريع ويب وتصميم وشبكات: من شغل حقيقي لعميل لحد المفاهيم الشخصية." data-en="Web, design and networking projects: from real client work to personal concepts.">مشاريع ويب وتصميم وشبكات: من شغل حقيقي لعميل لحد المفاهيم الشخصية.</p>
+      <div class="work-grid">
+
+        <article class="card reveal">
+          <div class="card-media"><img src="assets/harbyezz.webp" alt="الصفحة الرئيسية لموقع harbyezz.com" data-alt-ar="الصفحة الرئيسية لموقع harbyezz.com" data-alt-en="Homepage of harbyezz.com" width="1600" height="1000" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker" data-ar="موقع عميل · HTML / CSS / JS" data-en="Client website · HTML / CSS / JS">موقع عميل · HTML / CSS / JS</p>
+            <h3>harbyezz.com</h3>
+            <p class="card-desc" data-ar="موقع شخصي للأستاذ الدكتور حربي عزالدين النجار، خبير ترميم المنسوجات التاريخية. تصميم متجاوب، دعم كامل للعربية والإنجليزية، وبنية محتوى واضحة." data-en="A personal site for Prof. Dr. Harby Ezzeldeen El-Naggar, a specialist in historical textile restoration. Responsive design, full Arabic and English support, and a clear content structure.">موقع شخصي للأستاذ الدكتور حربي عزالدين النجار، خبير ترميم المنسوجات التاريخية. تصميم متجاوب، دعم كامل للعربية والإنجليزية، وبنية محتوى واضحة.</p>
+            <div class="card-links">
+              <a href="https://harbyezz.com/" target="_blank" rel="noopener" data-ar="زيارة الموقع" data-en="Visit site">زيارة الموقع</a>
+              <a href="https://mahmoud-awad-it.github.io/harbyezz-website/" target="_blank" rel="noopener" data-ar="نسخة الديمو" data-en="Demo">نسخة الديمو</a>
+              <a href="https://github.com/mahmoud-awad-it/harbyezz-website" target="_blank" rel="noopener" data-ar="الكود" data-en="Source code">الكود</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media"><img src="assets/malvano.webp" alt="مونوجرام Malvano" data-alt-ar="مونوجرام Malvano" data-alt-en="Malvano monogram" width="1600" height="1000" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker" data-ar="هوية بصرية · Malvano" data-en="Brand identity · Malvano">هوية بصرية · Malvano</p>
+            <h3 data-ar="Malvano — مونوجرام وهوية" data-en="Malvano — monogram &amp; identity">Malvano — مونوجرام وهوية</h3>
+            <p class="card-desc" data-ar="مونوجرام MA جوه شكل دائري، مع نسخة معكوسة للخلفيات الغامقة، ولوكاب أفقي وكارت شكر وتوقيع: نظام هوية كامل." data-en="An MA monogram inside a circular form, with a reversed version for dark backgrounds, plus a horizontal lockup, thank-you card and signature: a complete identity system.">مونوجرام MA جوه شكل دائري، مع نسخة معكوسة للخلفيات الغامقة، ولوكاب أفقي وكارت شكر وتوقيع: نظام هوية كامل.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media"><img src="assets/nabd.webp" alt="هوية NABD" data-alt-ar="هوية NABD" data-alt-en="NABD identity" width="1600" height="1000" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker" data-ar="هوية بصرية · NABD" data-en="Brand identity · NABD">هوية بصرية · NABD</p>
+            <h3 data-ar="NABD — هوية شركة دعم فني" data-en="NABD — IT support identity">NABD — هوية شركة دعم فني</h3>
+            <p class="card-desc" data-ar="لوكاب أفقي وأيقونة مدمجة لشركة دعم تقني: علامة على شكل نبضة، وألوان واضحة تشتغل على الخلفيات الفاتحة والغامقة." data-en="A horizontal lockup and a compact icon for an IT support company: a pulse-shaped mark and colours that hold up on light and dark backgrounds.">لوكاب أفقي وأيقونة مدمجة لشركة دعم تقني: علامة على شكل نبضة، وألوان واضحة تشتغل على الخلفيات الفاتحة والغامقة.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media"><img src="assets/coffee.webp" alt="هوية بن الدار على كيس التغليف" data-alt-ar="هوية بن الدار على كيس التغليف" data-alt-en="Bunnal Dar identity on the packaging bag" width="1600" height="1000" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker" data-ar="هوية علامة · بن الدار" data-en="Brand identity · Bunnal Dar">هوية علامة · بن الدار</p>
+            <h3 data-ar="بن الدار — هوية قهوة مختصة" data-en="Bunnal Dar — specialty coffee identity">بن الدار — هوية قهوة مختصة</h3>
+            <p class="card-desc" data-ar="من الاسم والشعار لحد كروت المنتجات والتغليف وقائمة الأسعار وصفحة الطلب: هوية كاملة لعلامة قهوة، بالعربي وبأسلوب دافئ." data-en="From the name and logo to product cards, packaging, a price list and an ordering page: a complete identity for a coffee brand, in Arabic and with a warm feel.">من الاسم والشعار لحد كروت المنتجات والتغليف وقائمة الأسعار وصفحة الطلب: هوية كاملة لعلامة قهوة، بالعربي وبأسلوب دافئ.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media"><img src="assets/fashion.webp" alt="تصميم جرافيك لمتجر ملابس" data-alt-ar="تصميم جرافيك لمتجر ملابس" data-alt-en="Fashion store graphic design" width="1600" height="1000" loading="lazy"></div>
+          <div class="card-body">
+            <p class="card-kicker" data-ar="تصميم تجاري · مفهوم" data-en="Retail graphic · concept">تصميم تجاري · مفهوم</p>
+            <h3 data-ar="Fashion Store — جرافيك متجر" data-en="Fashion Store — retail graphic">Fashion Store — جرافيك متجر</h3>
+            <p class="card-desc" data-ar="لوحة صفراء قوية، رمز علّاقة، وتايبوغرافيا مباشرة: تصميم إعلاني لمتجر ملابس بمفهوم واحد واضح." data-en="A strong yellow field, a hanger symbol and direct typography: a retail graphic built around a single clear idea.">لوحة صفراء قوية، رمز علّاقة، وتايبوغرافيا مباشرة: تصميم إعلاني لمتجر ملابس بمفهوم واحد واضح.</p>
+          </div>
+        </article>
+
+        <article class="card card--text reveal">
+          <div class="card-body">
+            <p class="card-kicker" data-ar="شبكات · Cisco Packet Tracer" data-en="Networking · Cisco Packet Tracer">شبكات · Cisco Packet Tracer</p>
+            <h3 data-ar="تصميم شبكة لثلاثة فروع" data-en="Three-site network design">تصميم شبكة لثلاثة فروع</h3>
+            <p class="card-desc" data-ar="توبولوجي لثلاثة فروع فيه مسار بديل عند العطل، VLANs، وOSPF، مع خطة عناوين IP موثّقة. اتعمل على Cisco Packet Tracer." data-en="A three-site topology with a redundant path, VLANs and OSPF, plus a documented IP plan. Built in Cisco Packet Tracer.">توبولوجي لثلاثة فروع فيه مسار بديل عند العطل، VLANs، وOSPF، مع خطة عناوين IP موثّقة. اتعمل على Cisco Packet Tracer.</p>
+          </div>
+        </article>
+
+        <article class="card card--text reveal">
+          <div class="card-body">
+            <p class="card-kicker" data-ar="قيد التنفيذ · مشروع شخصي" data-en="In progress · personal project">قيد التنفيذ · مشروع شخصي</p>
+            <h3 data-ar="Ghali — مساعد ذكي" data-en="Ghali — AI assistant">Ghali — مساعد ذكي</h3>
+            <p class="card-desc" data-ar="بوت محادثة على واجهات نماذج اللغة: إدارة البرومبت، سياق المحادثة، والتكامل مع الـAPI." data-en="A conversational bot on LLM APIs: prompt handling, conversation flow and API integration.">بوت محادثة على واجهات نماذج اللغة: إدارة البرومبت، سياق المحادثة، والتكامل مع الـAPI.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+  <section class="section" id="services">
+    <div class="wrap">
+      <h2 class="section-title reveal" data-ar="خدماتي" data-en="Services">خدماتي</h2>
+      <p class="section-sub reveal" data-ar="اللي أقدر أسلّمه لك، من أول الشغل لحد التسليم." data-en="What I can deliver, from first draft to handover.">اللي أقدر أسلّمه لك، من أول الشغل لحد التسليم.</p>
+      <div class="services">
+        <div class="service reveal">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+          <h3 data-ar="صفحات ومواقع أمامية" data-en="Front-end pages &amp; websites">صفحات ومواقع أمامية</h3>
+          <p data-ar="صفحة هبوط أو موقع تعريفي بـ HTML وCSS وJavaScript: متجاوب، سريع، ودعم عربي/إنجليزي وRTL." data-en="A landing page or profile site in HTML, CSS and JavaScript: responsive, fast, with Arabic/English and RTL support.">صفحة هبوط أو موقع تعريفي بـ HTML وCSS وJavaScript: متجاوب، سريع، ودعم عربي/إنجليزي وRTL.</p>
+        </div>
+        <div class="service reveal">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></div>
+          <h3 data-ar="تصميم جرافيك وهوية بصرية" data-en="Graphic design &amp; brand identity">تصميم جرافيك وهوية بصرية</h3>
+          <p data-ar="شعار، نظام ألوان، تطبيقات الهوية (كروت، تغليف، سوشيال)، وقائمة أسعار أو كتالوج." data-en="Logo, colour system, identity applications (cards, packaging, social), and a price list or catalogue.">شعار، نظام ألوان، تطبيقات الهوية (كروت، تغليف، سوشيال)، وقائمة أسعار أو كتالوج.</p>
+        </div>
+        <div class="service reveal">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="4.9" y1="4.9" x2="9.2" y2="9.2"/><line x1="14.8" y1="14.8" x2="19.1" y2="19.1"/><line x1="14.8" y1="9.2" x2="19.1" y2="4.9"/><line x1="9.2" y1="14.8" x2="4.9" y2="19.1"/></svg></div>
+          <h3 data-ar="دعم فني وحل أعطال" data-en="IT support &amp; troubleshooting">دعم فني وحل أعطال</h3>
+          <p data-ar="ويندوز وويندوز سيرفر، أعطال الأجهزة والبرامج والشبكة، وتوثيق الحل خطوة بخطوة." data-en="Windows and Windows Server, hardware, software and network faults, with the fix documented step by step.">ويندوز وويندوز سيرفر، أعطال الأجهزة والبرامج والشبكة، وتوثيق الحل خطوة بخطوة.</p>
+        </div>
+        <div class="service reveal">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="6" height="6" rx="1.2"/><rect x="16" y="2" width="6" height="6" rx="1.2"/><rect x="9" y="16" width="6" height="6" rx="1.2"/><path d="M5 8v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8"/><path d="M12 14v2"/></svg></div>
+          <h3 data-ar="إعداد وتكوين شبكات" data-en="Network setup &amp; configuration">إعداد وتكوين شبكات</h3>
+          <p data-ar="تخطيط عناوين IP، VLANs، راوتنج أساسي (OSPF)، وإعداد فايروول FortiGate." data-en="IP addressing plans, VLANs, basic routing (OSPF), and FortiGate firewall setup.">تخطيط عناوين IP، VLANs، راوتنج أساسي (OSPF)، وإعداد فايروول FortiGate.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="wrap">
+      <h2 class="section-title reveal" data-ar="الخبرة" data-en="Experience">الخبرة</h2>
+      <p class="section-sub reveal" data-ar="شغل وتدريب في تكنولوجيا المعلومات والشبكات." data-en="Work and training in IT and networking.">شغل وتدريب في تكنولوجيا المعلومات والشبكات.</p>
+      <ul class="timeline reveal">
+        <li>
+          <p class="tl-role" data-ar="أخصائي دعم فني · Union Coatings" data-en="IT Support Specialist · Union Coatings">أخصائي دعم فني · Union Coatings</p>
+          <p class="tl-meta" data-ar="يوليو 2026 – سبتمبر 2026" data-en="Jul 2026 – Sep 2026">يوليو 2026 – سبتمبر 2026</p>
+          <p class="tl-desc" data-ar="متابعة سيرفرات الشبكة، عمليات فايروول FortiGate، وحل أعطال الهاردوير والسوفتوير والشبكة للمستخدمين." data-en="Monitored network servers, handled FortiGate firewall operations, and resolved hardware, software and network faults for end users.">متابعة سيرفرات الشبكة، عمليات فايروول FortiGate، وحل أعطال الهاردوير والسوفتوير والشبكة للمستخدمين.</p>
+        </li>
+        <li>
+          <p class="tl-role" data-ar="تدريب إدارة أنظمة · المعهد القومي للاتصالات (NTI)" data-en="System Administration Intern · NTI">تدريب إدارة أنظمة · المعهد القومي للاتصالات (NTI)</p>
+          <p class="tl-meta" data-ar="ديسمبر 2025 – فبراير 2026 · النتيجة 96%" data-en="Dec 2025 – Feb 2026 · scored 96%">ديسمبر 2025 – فبراير 2026 · النتيجة 96%</p>
+          <p class="tl-desc" data-ar="إدارة لينكس (مستخدمين، صلاحيات، SSH، FTP، حزم) وحل مشاكل النظام." data-en="Linux administration (users, permissions, SSH, FTP, packages) and system troubleshooting.">إدارة لينكس (مستخدمين، صلاحيات، SSH، FTP، حزم) وحل مشاكل النظام.</p>
+        </li>
+        <li>
+          <p class="tl-role" data-ar="تدريب أمن شبكات · IT Gate" data-en="Network Security Intern · IT Gate">تدريب أمن شبكات · IT Gate</p>
+          <p class="tl-meta" data-ar="ديسمبر 2024 – يونيو 2025" data-en="Dec 2024 – Jun 2025">ديسمبر 2024 – يونيو 2025</p>
+          <p class="tl-desc" data-ar="راوتنج وسويتشنج سيسكو (VLANs، STP، EtherChannel)، OSPF وEIGRP، دعم Windows Server، ACLs وقواعد الفايروول." data-en="Cisco routing and switching (VLANs, STP, EtherChannel), OSPF and EIGRP, Windows Server support, ACLs and firewall rules.">راوتنج وسويتشنج سيسكو (VLANs، STP، EtherChannel)، OSPF وEIGRP، دعم Windows Server، ACLs وقواعد الفايروول.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2 data-ar="خلّينا نشتغل على مشروعك" data-en="Let's work on your project">خلّينا نشتغل على مشروعك</h2>
+      <p data-ar="متاح لمشاريع العمل الحر والعمل عن بُعد. ابعتلي تفاصيل المشروع على واتساب أو الإيميل، وهرد عليك في أقرب وقت." data-en="Available for freelance and remote projects. Send me the details on WhatsApp or email and I'll reply as soon as I can.">متاح لمشاريع العمل الحر والعمل عن بُعد. ابعتلي تفاصيل المشروع على واتساب أو الإيميل، وهرد عليك في أقرب وقت.</p>
+      <div class="contact-grid">
+        <a class="contact-link" href="https://wa.me/201022399868" target="_blank" rel="noopener">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg></span>
+          <span><strong data-ar="واتساب" data-en="WhatsApp">واتساب</strong><span dir="ltr">+20 102 239 9868</span></span>
+        </a>
+        <a class="contact-link" href="mailto:awadmahmoud5040@gmail.com">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 6.5l9 6 9-6"/></svg></span>
+          <span><strong data-ar="الإيميل" data-en="Email">الإيميل</strong><span dir="ltr">awadmahmoud5040@gmail.com</span></span>
+        </a>
+        <a class="contact-link" href="https://www.linkedin.com/in/mahmoudawadelshahat" target="_blank" rel="noopener">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10.5V17"/><circle cx="7.5" cy="7.6" r="0.9" fill="currentColor" stroke="none"/><path d="M11.5 17v-3.6a2.4 2.4 0 0 1 4.8 0V17"/><path d="M11.5 10.5V17"/></svg></span>
+          <span><strong data-ar="لينكدإن" data-en="LinkedIn">لينكدإن</strong><span dir="ltr">/in/mahmoudawadelshahat</span></span>
+        </a>
+        <a class="contact-link" href="https://github.com/mahmoud-awad-it" target="_blank" rel="noopener">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.6"/><circle cx="6" cy="18" r="2.6"/><circle cx="18" cy="8" r="2.6"/><path d="M6 8.6v6.8"/><path d="M18 10.6c0 3.2-2.2 4.4-5 5.2-2.6.8-3.6 1.2-3.6 2.2"/></svg></span>
+          <span><strong data-ar="جيت هاب" data-en="GitHub">جيت هاب</strong><span dir="ltr">github.com/mahmoud-awad-it</span></span>
+        </a>
+        <a class="contact-link" href="assets/Mahmoud-Awad-CV.pdf" target="_blank" rel="noopener">
+          <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.5H7A2.5 2.5 0 0 0 4.5 5v14A2.5 2.5 0 0 0 7 21.5h10a2.5 2.5 0 0 0 2.5-2.5V8z"/><path d="M14 2.5V8h5.5"/><path d="M12 11v6"/><path d="M9.5 14.5L12 17l2.5-2.5"/></svg></span>
+          <span><strong data-ar="السيرة الذاتية" data-en="CV">السيرة الذاتية</strong><span data-ar="PDF · تحميل" data-en="PDF · download">PDF · تحميل</span></span>
+        </a>
+      </div>
+      <div class="footer">
+        <span>© 2026 <span data-ar="محمود عوض الشحات" data-en="Mahmoud Awad El Shahat">محمود عوض الشحات</span></span>
+        <span data-ar="مبني بـ HTML وCSS، ومستضاف على GitHub Pages" data-en="Built with HTML and CSS, hosted on GitHub Pages">مبني بـ HTML وCSS، ومستضاف على GitHub Pages</span>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+(function () {
+  var root = document.documentElement;
+  var btn = document.getElementById('langBtn');
+  var KEY = 'ma-site-lang';
+  var TITLES = {
+    ar: 'محمود عوض الشحات · مطوّر واجهات أمامية ومصمم جرافيك',
+    en: 'Mahmoud Awad El Shahat · Front-End Developer & Graphic Designer'
+  };
+  function apply(lang) {
+    root.setAttribute('lang', lang);
+    root.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    var nodes = document.querySelectorAll('[data-ar]');
+    for (var i = 0; i < nodes.length; i++) {
+      var v = nodes[i].getAttribute('data-' + lang);
+      if (v !== null) { nodes[i].innerHTML = v; }
+    }
+    var imgs = document.querySelectorAll('[data-alt-ar]');
+    for (var j = 0; j < imgs.length; j++) {
+      var a = imgs[j].getAttribute('data-alt-' + lang);
+      if (a !== null) { imgs[j].setAttribute('alt', a); }
+    }
+    document.title = TITLES[lang];
+    btn.textContent = lang === 'ar' ? 'EN' : 'عربي';
+    btn.setAttribute('aria-label', lang === 'ar' ? 'Switch to English' : 'التبديل إلى العربية');
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+  }
+  var initial = 'ar';
+  var m = /[?&]lang=(ar|en)/.exec(location.search);
+  if (m) {
+    initial = m[1];
+  } else {
+    try { initial = localStorage.getItem(KEY) || 'ar'; } catch (e) {}
+  }
+  apply(initial);
+  btn.addEventListener('click', function () {
+    apply(root.getAttribute('lang') === 'ar' ? 'en' : 'ar');
+  });
+
+  var header = document.querySelector('.site-header');
+  function onScroll() { header.classList.toggle('scrolled', window.scrollY > 8); }
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduced) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    for (var k = 0; k < items.length; k++) { io.observe(items[k]); }
+  } else {
+    for (var m = 0; m < items.length; m++) { items[m].classList.add('in'); }
+  }
+})();
+</script>
+</body>
+</html>
